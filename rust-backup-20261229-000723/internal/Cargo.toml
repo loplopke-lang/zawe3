@@ -1,0 +1,17 @@
+[package]
+name = "internal"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "sinky"
+crate-type = ["cdylib"]
+
+[dependencies]
+shared = { workspace = true }
+jni = { workspace = true }
+once_cell = { workspace = true }
+parking_lot = { workspace = true }
+windows = { workspace = true }
+
+[build-dependencies]

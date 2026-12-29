@@ -1,0 +1,15 @@
+[package]
+name = "external"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "sinky_external"
+path = "src/main.rs"
+
+[dependencies]
+shared = { workspace = true }
+windows = { workspace = true }
+imgui = "0.12"
+imgui-glow-renderer = "0.13"
+glow = "0.14"
